@@ -1,5 +1,5 @@
-/* MyMoney NEXT V8.1.93 - network-first pages to avoid stale interface */
-const CACHE='mymoney-next-v8193-mobile-layout-20261129';
+/* MyMoney NEXT V8.1.94 - network-first pages to avoid stale interface */
+const CACHE='mymoney-next-v8194-budget-scroll-20261129';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
   // Retire old page caches so an offline navigation cannot reopen an outdated UI.
